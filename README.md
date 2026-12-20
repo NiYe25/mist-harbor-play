@@ -14,7 +14,7 @@ The first load fetches the Godot web runtime. Wait for the progress indicator to
 - Esc: release the mouse
 - R: restart after winning or defeat
 
-Fight through two pursuers, then face the Harbor Enforcer. Attacks are telegraphed; dodge to avoid damage. Clear both waves to secure the alley.
+On touch screens, drag to look, use the on-screen pad to move, and tap Attack or Dodge. Fight across the expanded harbor plaza, using the cargo containers as cover. Face two pursuers, then the Harbor Enforcer; attacks are telegraphed, so dodge to avoid damage.
 
 Requires WebGL 2. This repository contains only the public web export; the game source remains in the private `MistHarbor-Godot` repository.
 Public browser-playable build of the original Mist Harbor Godot prototype
